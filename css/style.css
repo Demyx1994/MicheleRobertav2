@@ -1089,10 +1089,12 @@ select.form-control:not([size]):not([multiple]){
 /* versione ridotta per gli smartphone */
 @media (max-width: 767px) {
     .home-slider .countdown.main-time {
-        top: 90px;
-        right: 5px;
+        top: auto;
+        right: auto;
+        bottom: 10px;
+        left: 5px;
         transform: scale(0.6);
-        transform-origin: top right;
+        transform-origin: bottom left;
     }
 }
 
@@ -1220,7 +1222,25 @@ select.form-control:not([size]):not([multiple]){
 
 
 
-
+@media (max-width: 767px) {
+    .home-slider {
+        height: 85vh;          /* fallback per browser vecchi */
+        height: 85svh;         /* altezza reale visibile sul telefono */
+        min-height: 480px;
+        overflow: hidden;
+    }
+    .home-slider .rslides,
+    .home-slider .rslides li {
+        height: 100%;
+    }
+    .home-slider .rslides li img {
+        width: 100%;
+        height: 100%;
+        float: none;
+        object-fit: cover;               /* riempie lo spazio senza deformare */
+        object-position: center 30%;     /* punto che resta sempre visibile */
+    }
+}
 
 
 
