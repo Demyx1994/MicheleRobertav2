@@ -1172,6 +1172,47 @@ select.form-control:not([size]):not([multiple]){
 .floating-cta:hover { background: #6b0e20; color: #fff; }
 
 
+.gift-box {
+  background: #fff;
+  border: 2px solid #881228;
+  border-radius: 12px;
+  padding: 50px 20px;
+  margin: 40px auto;
+  max-width: 900px;
+  text-align: center;
+}
+.gift-box h2 { color: #881228; font-weight: 800; }
+.gift-box p  { color: #333; font-size: 1.1rem; }
+
+.iban-card {
+  display: inline-block;
+  background: #fff8f9;
+  border: 1px dashed #881228;
+  border-radius: 10px;
+  padding: 24px 32px;
+  margin-top: 10px;
+}
+.iban-number {
+  font-family: "Courier New", monospace;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #881228;
+  word-break: break-all;      /* evita lo scroll orizzontale su smartphone */
+  user-select: all;           /* un tocco seleziona tutto l'IBAN */
+}
+.btn-copy {
+  background: #881228;
+  color: #fff;
+  border: 0;
+  border-radius: 30px;
+  padding: 10px 28px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s;
+}
+.btn-copy:hover { background: #6b0e20; }
+.copy-feedback { display: block; margin-top: 8px; color: #2e7d32; font-weight: 600; min-height: 1.2em; }
 
 
 
